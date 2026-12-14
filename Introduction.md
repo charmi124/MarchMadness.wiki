@@ -13,6 +13,6 @@ We used data from the regular-season performance, tournament results, and tourna
 * [Discussion](url)
 
 ## Project Resources
-* [Project Repository](url)
+* [Project Repository](https://github.com/charmi124/MarchMadness)
 * [Data Source](https://github.com/KernelMcGregor/2026MMMLM?utm_source=chatgpt.com)
 * [Kaggle Competition](https://www.kaggle.com/competitions/march-machine-learning-mania-2026/overview)
