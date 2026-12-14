@@ -8,7 +8,7 @@ We used data from the regular-season performance, tournament results, and tourna
 ## Table of Contents
 * [Introduction](https://github.com/charmi124/MarchMadness/wiki/Introduction)
 * [Data and Preprocessing](https://github.com/charmi124/MarchMadness/wiki/Data-and-Preprocessing)
-* [Modeling Techniques](url)
+* [Modeling Techniques](https://github.com/charmi124/MarchMadness/wiki/Modeling-Techniques)
 * [Results](url)
 * [Discussion](https://github.com/charmi124/MarchMadness/wiki/Discussion)
 
