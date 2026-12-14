@@ -1,4 +1,4 @@
-A table of contents with links should be included.
+### Predicting NCAA March Madness Game Outcomes
 
 Our goal of this project is to predict the upcoming winner of the NCAA Men's March Madness tournament basketball games using historical data from past tournaments. 
 
