@@ -1,4 +1,8 @@
-# 1. Overview
+# 1. Overview (Do we need this)
+After preparing our datasets and creating the predictor variables, we trained and evaluated three different approaches for predicting NCAA tournament game outcomes. We compared the Better Seed Baseline, Logistic Regression, and K-Nearest Neighbors (KNN) to determine which approach performed best.
+
+Our evaluation focused on two metrics: test accuracy and Brier Score. We used these results to compare the models and identify which approach was most effective for our March Madness predictions.
+
 # 2. Model Performance
 <img width="1041" height="303" alt="image" src="https://github.com/user-attachments/assets/bb43384b-0ee3-4044-937d-f2a4cb9f2b1e" />
 
