@@ -12,8 +12,7 @@ How to interpret the coefficients -
 3. Points Scored - Positive coefficient, as points scored increases, the probability of Team A winning increases.
 4. Points Allowed - Negative coefficient, as points allowed increases, the probability of Team A winning decreases.
 
-<img width="2700" height="1500" alt="logistic_coefficients" src="https://github.com/user-attachments/assets/81b24051-5895-41ae-8acd-28a548bdce4f" />
-
+<img width="1422" height="783" alt="Screenshot 2026-12-15 at 7 58 13 PM" src="https://github.com/user-attachments/assets/302ac07b-ca41-41ac-8308-ad37e26fac00" />
 
 
 ## K-Nearest Neighbors (KNN)
@@ -26,5 +25,5 @@ How to interpret the coefficients -
 * Why we chose K=31
 We chose our K as 31 because we got the highest validation accuracy at 31. We did not test beyond that but would have liked to because we want to see where the highest validation accuracy would have been at, but we should be careful not to go too high as that can cause underfitting. We tested odd numbers until 31 and at first (until around 15) the validation accuracy was fluctuating and then was increasing until 31. 
 
-<img width="2700" height="1500" alt="knn_validation" src="https://github.com/user-attachments/assets/341b98d4-d7f4-450f-ae5a-85f8ffd1cc3c" />
+<img width="1340" height="742" alt="Screenshot 2026-12-15 at 7 52 16 PM" src="https://github.com/user-attachments/assets/bdb8e31a-2788-4e84-b5e4-8b51e354f6f1" />
 
