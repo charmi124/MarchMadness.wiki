@@ -72,7 +72,8 @@ We split up our tournament games into training, validation, and testing sets bas
 
 <img width="536" height="73" alt="Screenshot 2026-12-15 at 8 42 46 PM" src="https://github.com/user-attachments/assets/f085c9c2-b11e-4137-a1dc-448dbd43a924" />
 
-#### Training
+_**Training**_
+
 * 76.7%
 * Seasons: 1985-2015
 * * 31 tournaments
@@ -81,14 +82,14 @@ We split up our tournament games into training, validation, and testing sets bas
 We wanted most of our data to be trained to learn patterns from past tournament games. 
 The model looks at information like seed differences, win percentage differences, points scored, and points allowed to learn what might help predict a winner. 
 
-# Validation
+_**Validation**_
 * 10.4%
 * Seasons: 2016-2019
 * * 268 games
 
 We needed separate games to compare our K values in order to select the best K for KNN. We tested odd integers to reduce the chances of a tie. Out of the K values that we tested K = 31 had the highest validation accuracy
 
-# Testing
+_**Testing**_
 * 12.9%
 * Seasons: 2021-2025
 * * 334 games
