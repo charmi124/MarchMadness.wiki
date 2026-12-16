@@ -68,3 +68,32 @@ Our Target variable: **Win**
 
 ### 3.6 Splitting our Data
 
+We split up our tournament games into training, validation, and testing sets based on seasons.
+
+<img width="536" height="73" alt="Screenshot 2026-12-15 at 8 42 46 PM" src="https://github.com/user-attachments/assets/f085c9c2-b11e-4137-a1dc-448dbd43a924" />
+
+# Training
+* 76.7%
+* Seasons: 1985-2015
+* * 31 tournaments
+* * 1,983 games
+
+We wanted most of our data to be trained to learn patterns from past tournament games. 
+The model looks at information like seed differences, win percentage differences, points scored, and points allowed to learn what might help predict a winner. 
+
+# Validation
+* 10.4%
+* Seasons: 2016-2019
+* * 268 games
+
+We needed separate games to compare our K values in order to select the best K for KNN. We tested odd integers to reduce the chances of a tie. Out of the K values that we tested K = 31 had the highest validation accuracy
+
+# Testing
+* 12.9%
+* Seasons: 2021-2025
+* * 334 games
+
+We kept the most recent games separate to evaluate how well our models predicted unseen outcomes. This would give us an more realistic idea of how well our models might perform in the future when we predict future NCAA tournament games.
+
+<img width="1256" height="793" alt="Screenshot 2026-12-15 at 8 35 54 PM" src="https://github.com/user-attachments/assets/77352256-b347-4a15-a767-84a0aa85c717" />
+> Note that there was no 2020 NCAA Season
