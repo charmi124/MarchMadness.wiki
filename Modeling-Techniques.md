@@ -4,8 +4,6 @@ Our project utilized 2 machine learning models to predict the winners of the NCA
 
 Both models are supervised classification models which utilized our 4 predictor variables (seed difference, win percentage difference, points scored difference, and points allowed difference) to predict our target variable (whether Team A wins (1) or loses (0))
 
-`EXPLAIN WHY WE SELECTED THESE MODELS`
-
 
 ## Logistic Regression
 
