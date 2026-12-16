@@ -72,7 +72,7 @@ We split up our tournament games into training, validation, and testing sets bas
 
 <img width="536" height="73" alt="Screenshot 2026-12-15 at 8 42 46 PM" src="https://github.com/user-attachments/assets/f085c9c2-b11e-4137-a1dc-448dbd43a924" />
 
-# Training
+#### Training
 * 76.7%
 * Seasons: 1985-2015
 * * 31 tournaments
