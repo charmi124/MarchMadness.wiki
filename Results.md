@@ -24,3 +24,5 @@ Logistic Regression achieved a Brier Score of 0.2009, compared to 0.2115 for KNN
 Based on our results, we consider Logistic Regression the best-performing model among the three approaches tested. It achieved 71.86% test accuracy and a Brier Score of 0.2009.
 
 Although none of the models can predict every tournament outcome correctly, Logistic Regression provided the strongest results in our evaluation. We would use it as our preferred model for making March Madness game predictions.
+
+<img width="791" height="498" alt="Screenshot 2026-12-15 at 7 37 34 PM" src="https://github.com/user-attachments/assets/83b50a62-7452-4a7d-8da7-5eba5ce15444" />
