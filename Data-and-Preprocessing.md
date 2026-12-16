@@ -1,4 +1,3 @@
-A page detailing the data used, including but not limited to: an outline of necessary pre-processing steps
 
 ## 1. Our Datasets
 Our project utilizes 3 historical NCAA basketball datasets: 
