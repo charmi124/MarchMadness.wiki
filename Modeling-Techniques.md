@@ -1,16 +1,36 @@
-## Linear Regression
-* How it works - Combines four variables into a weighted score and then turns it into the probability where Team A wins based off of historical matchups.
+Our project utilized 2 machine learning models to predict the winners of the NCAA March Madness games:
+1. Logistic Regression
+1. K-Nearest  Neighbors (KNN)
+
+Both models are supervised classification models which utilized our 4 predictor variables (seed difference, win percentage difference, points scored difference, and points allowed difference) to predict our target variable (whether Team A wins (1) or loses (0))
+
+`EXPLAIN WHY WE SELECTED THESE MODELS`
+
+
+## Logistic Regression
+
+How it works: 
+Logistic Regression combines four predictor variables into a weighted score and then turns it into the probability where Team A wins based off of historical matchups. It essentially converts the score into a probability between 0 and 1
+
+Example)
+* **Probability above 50%: ** Predict Team A wins (1)
+* **Probability below 50%: ** Predict Team A loses (0)
 
 * Why we chose it
-1. Binary outcome - Won(1) or Lost(0)
-2. Interpretable coefficients - Easy to understand numbers and can help us understand how each team statistic effects predicted odds of winning
-3. Probabilistic prediction - Gives us a probability that can be used to determine win/loss prediction
+1. **Binary outcome** - Our target variable has 2 outcomes: Won(1) or Lost(0)
+2. **Interpretable coefficients** - Easy to understand numbers and can help us understand how each team statistic effects predicted odds of winning
+3.** Probabilistic prediction** - Gives us a probability that can be used to determine win/loss prediction
 
-How to interpret the coefficients - 
-1. Seed - Negative coeffcient, as the seed number increases, the predicted probability of Team A winning decreases, assuming other variables stay the same.
-2. Win % - Negative coefficient, as win percentage increases, the model's predicted probability of Team A winning decreases, assuming the other variables stay constant.
-3. Points Scored - Positive coefficient, as points scored increases, the probability of Team A winning increases.
-4. Points Allowed - Negative coefficient, as points allowed increases, the probability of Team A winning decreases.
+How to interpret the coefficients:
+
+Logistic Regression assigned a coefficient to each of our 4 predictor variables using our historical NCAA tournament results. 
+
+A positive coefficient increases the odds of Team A winning which means that increasing a predictor increases the predicted odds of Team A winning, while a negative coefficient means that increasing it decreases the predicted odds, assuming the other predictors remain constant.
+ 
+1. **Seed** - Negative coefficient, as the seed number increases, the predicted probability of Team A winning decreases, assuming other variables stay the same.
+2.** Win %** - Negative coefficient, as win percentage increases, the model's predicted probability of Team A winning decreases, assuming the other variables stay constant.
+3. **Points Scored** - Positive coefficient, as points scored increases, the probability of Team A winning increases.
+4. **Points Allowed** - Negative coefficient, as points allowed increases, the probability of Team A winning decreases.
 
 <img width="1422" height="783" alt="Screenshot 2026-12-15 at 7 58 13 PM" src="https://github.com/user-attachments/assets/302ac07b-ca41-41ac-8308-ad37e26fac00" />
 
