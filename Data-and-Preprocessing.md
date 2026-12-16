@@ -47,4 +47,24 @@ We organized our regular season team data to provide a record for every game the
 We also merged our regular season statistics with the seed dataset using **Season** and **Team ID** to combine our datasets.
 
 ### 3.4 Predictor Variables
+Created 4 predictor variables: Team A <smaller numerical Team ID> - Team B statistics
+
+* **Seed Difference:** Team A Seed - Team B Seed
+*** Win Percentage Difference:** Team A Win % - Team B Win %
+* **Points Scored Difference:** Team A Avg. Points Scored - Team B Avg. Points Scored
+* **Points Allowed Difference:** Team A Avg. Points Allowed − Team B Avg. Points Allowed
+
+example)
+Team A seed is 2 and Team B seed is 5:
+`SeedDiff = 2 - 5 = -3`
+
+### 3.5 Target Variable
+
+We used a binary classification strategy to determine if teams would win or if teams would lose with 2 possible outcomes: 
+
+Our Target variable: **Win**
+* **1**: team A won
+* **0**: team A lost
+
+### 3.6 Splitting our Data
 
