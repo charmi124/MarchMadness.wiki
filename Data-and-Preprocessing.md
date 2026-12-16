@@ -27,30 +27,24 @@ Before combining our datasets, we looked at the following:
 * Duplicate rows
 * Years covered
 
+### 3.2 Cleaning data
 
-| Before | After |
-|---|---:|
-| W01 | 1 |
-| X05 | 5 |
-| Y12 | 12 |
+Tournament seeds were stored as text such as W01 and X08. So we took the numerical part of each seed:
+* Example:
+* * W01 = 1
+* * X08 = 8
 
+The lower seed number represents a higher ranked team. 
 
-- **Winning Percentage:** How often a team won its games.
-- **Average Points Scored:** How many points a team typically scored per game.
-- **Average Points Allowed:** How many points a team typically gave up per game.
+### 3.3 Regular Season Team Statistics
 
-| Statistic | Calculation |
-|---|---|
-| Winning Percentage | Games Won / Total Games Played |
-| Average Points Scored | Total Points Scored / Total Games Played |
-| Average Points Allowed | Total Points Allowed / Total Games Played |
+We organized our regular season team data to provide a record for every game the team played by grouping it by:
+* Total Wins 
+* Win Percentage
+* Average Points Scored
+* Average Points Allowed
 
-For example, if a team won 24 out of 30 regular-season games, its winning percentage would be 80%.
+We also merged our regular season statistics with the seed dataset using **Season** and **Team ID** to combine our datasets.
 
-These statistics allow us to summarize each team's overall, offensive, and defensive performance.
+### 3.4 Predictor Variables
 
-
-
-### 3.2 Our Four Predictor Variables
-
-### 3.3 Splitting Matchups
