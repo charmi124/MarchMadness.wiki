@@ -31,14 +31,15 @@ KNN had the lowest accuracy at 67.66% (correctly predicting 233/334 games), mean
 ## 2.2 Brier Score
 The Brier score measured how accurate the model's predicted probabilities were in relation to whether it correctly predicted the winner. Though this wasn't necessary for our project, the brier score was useful in seeing how reliable its probability predictions were and which team each model predicted to win.
 
+Logistic Regression achieved the lowest Brier Score of 0.2009, compared to 0.2115 for KNN. 
 
-Logistic Regression achieved the lowest Brier Score of 0.2009, compared to 0.2115 for KNN. Since a lower Brier Score indicates better probability predictions, Logistic Regression performed better in this comparison. This supports our test accuracy results and further shows why Logistic Regression was our strongest overall model.
+Since a lower Brier Score indicates better probability predictions, Logistic Regression performed better in this comparison. This supports our test accuracy results and further shows why Logistic Regression was our strongest overall model.
 
 <img width="675" height="418" alt="Screenshot 2026-12-15 at 7 56 30 PM" src="https://github.com/user-attachments/assets/6b49687b-824c-4d2e-8eb6-b65ace62cc87" />
 
 
 # 3. Which Model Performed Best?
 
-Based on our results, we consider Logistic Regression the best-performing model among the three approaches tested. It achieved 71.86% test accuracy and a Brier Score of 0.2009.
+Based on our results, we consider **Logistic Regression** the best-performing model among the three approaches tested. It achieved 71.86% test accuracy and a brier score of 0.2009.
 
-Although none of the models can predict every tournament outcome correctly, **Logistic Regression **provided the strongest results in our evaluation. We would use it as our preferred model for making March Madness game predictions.
+Although none of the models can predict every tournament outcome correctly, **Logistic Regression** provided the strongest results in our evaluation. We would use it as our preferred model for making March Madness game predictions.
