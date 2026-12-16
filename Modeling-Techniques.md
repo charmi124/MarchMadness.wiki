@@ -1,4 +1,4 @@
-##Linear Regression 
+## Linear Regression
 * How it works - Combines four variables into a weighted score and then turns it into the probability where Team A wins based off of historical matchups.
 
 * Why we chose it
@@ -16,7 +16,7 @@ How to interpret the coefficients -
 
 
 
-##K-Nearest Neighbors 
+## K-Nearest Neighbors (KNN)
 * How it works - Finds K most similar historical matchups using the four standardized features, and then predicts the winner based on the majority of those matchups.
 
 * Why we chose it - 
