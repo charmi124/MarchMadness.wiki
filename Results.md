@@ -14,9 +14,10 @@ Logistic Regression achieved an accuracy of 71.86%, outperforming the Better See
 The Better Seed Baseline achieved 69.76%, showing that team seeding alone provided a useful starting point for predicting tournament winners. KNN had the lowest accuracy at 67.66%, meaning it did not outperform the baseline.
 
 ## 2.2 Brier Score
-We also compared the Brier Scores for Logistic Regression and KNN.
 
-Logistic Regression achieved a Brier Score of 0.2009, compared to 0.2115 for KNN. This means Logistic Regression also performed better when evaluating its predicted probabilities.
+We used the Brier Score to evaluate how closely each model’s predicted win probabilities matched the actual tournament outcomes. This helped us compare not only which team each model predicted to win, but also how reliable its probability predictions were.
+
+Logistic Regression achieved the lowest Brier Score of 0.2009, compared to 0.2115 for KNN. Since a lower Brier Score indicates better probability predictions, Logistic Regression performed better in this comparison. This supports our test accuracy results and further shows why Logistic Regression was our strongest overall model.
 
 
 # 3. Which Model Performed Best?
