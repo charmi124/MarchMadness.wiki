@@ -1,4 +1,3 @@
-A discussion page including what aspects of the research went well, what areas could be improved (and how), and what additional research questions could be considered for future research.
 
 ## What Went Well
 
